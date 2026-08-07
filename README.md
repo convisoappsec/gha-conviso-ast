@@ -13,7 +13,7 @@ jobs:
   conviso-ast:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Running Conviso AST
         uses: convisoappsec/conviso-ast@main
         env:
