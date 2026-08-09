@@ -1,6 +1,6 @@
 name: "Conviso AST"
 description: "Scan your applications for vulnerabilities using Conviso AST"
-author: "Conviso"
+author: "Conviso Application Security"
 branding:
   icon: "activity"
   color: "blue"
@@ -11,8 +11,8 @@ inputs:
 runs:
   using: "docker"
   image: "docker://convisoappsec/convisoast:latest"
-  entrypoint: "/bin/sh"
   args:
-  - "-c"
-  - "set -f; exec conviso ast run $0"
-  - "${{ inputs.args }}"
+  - conviso
+  - ast
+  - run
+  - ${{ inputs.args }} 

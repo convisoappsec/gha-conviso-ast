@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Running Conviso AST
-        uses: convisoappsec/conviso-ast@main
+        uses: convisoappsec/gha-conviso-ast@main
         env:
           CONVISO_API_KEY: '${{ secrets.CONVISO_API_KEY }}'
         with:
