@@ -1,6 +1,6 @@
 name: "Conviso AST"
 description: "Scan your applications for vulnerabilities using Conviso AST"
-author: "Daniel Arenas"
+author: "Conviso Application Security"
 branding:
   icon: "activity"
   color: "blue"
@@ -10,7 +10,7 @@ inputs:
     default: ""
 runs:
   using: "docker"
-  image: "docker://convisoappsec/convisocli:latest"
+  image: "docker://convisoappsec/convisoast:latest"
   args:
   - conviso
   - ast

@@ -13,9 +13,9 @@ jobs:
   conviso-ast:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Running Conviso AST
-        uses: convisoappsec/conviso-ast@main
+        uses: convisoappsec/gha-conviso-ast@main
         env:
           CONVISO_API_KEY: '${{ secrets.CONVISO_API_KEY }}'
         with:
